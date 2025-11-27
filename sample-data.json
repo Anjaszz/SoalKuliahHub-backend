@@ -1,0 +1,102 @@
+[
+  {
+    "type": "multiple-choice",
+    "title": "Soal UTS Basis Data - Normalisasi",
+    "subject": "Basis Data",
+    "category": "UTS",
+    "difficulty": "medium",
+    "question": "Apa tujuan utama dari normalisasi database?",
+    "options": [
+      {
+        "option": "A",
+        "text": "Mengurangi redundansi data dan meningkatkan integritas data"
+      },
+      {
+        "option": "B",
+        "text": "Meningkatkan kecepatan query"
+      },
+      {
+        "option": "C",
+        "text": "Menambah jumlah tabel dalam database"
+      },
+      {
+        "option": "D",
+        "text": "Mengurangi ukuran database"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Normalisasi adalah proses mengorganisir data dalam database untuk mengurangi redundansi dan meningkatkan integritas data. Ini dilakukan dengan memecah tabel besar menjadi tabel-tabel yang lebih kecil dan mendefinisikan relasi antar tabel.",
+    "tags": ["Normalisasi", "Database Design", "SQL"]
+  },
+  {
+    "type": "multiple-choice",
+    "title": "Soal Quiz Pemrograman Web - JavaScript",
+    "subject": "Pemrograman Web",
+    "category": "Quiz",
+    "difficulty": "easy",
+    "question": "Apa output dari: console.log(typeof null)?",
+    "options": [
+      {
+        "option": "A",
+        "text": "null"
+      },
+      {
+        "option": "B",
+        "text": "undefined"
+      },
+      {
+        "option": "C",
+        "text": "object"
+      },
+      {
+        "option": "D",
+        "text": "number"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dalam JavaScript, typeof null mengembalikan 'object'. Ini adalah bug yang sudah ada sejak JavaScript dibuat dan tetap dipertahankan untuk backward compatibility.",
+    "tags": ["JavaScript", "Data Types", "typeof"]
+  },
+  {
+    "type": "essay",
+    "title": "Essay UAS Algoritma - Kompleksitas",
+    "subject": "Algoritma dan Struktur Data",
+    "category": "UAS",
+    "difficulty": "hard",
+    "essayQuestion": "Jelaskan perbedaan antara Time Complexity dan Space Complexity dalam analisis algoritma. Berikan contoh algoritma yang memiliki trade-off antara keduanya!",
+    "essayAnswer": "Time Complexity dan Space Complexity adalah dua metrik utama dalam analisis algoritma:\n\n1. Time Complexity:\n   - Mengukur seberapa lama algoritma berjalan terhadap ukuran input\n   - Biasanya dinyatakan dalam notasi Big O (O(n), O(log n), dll)\n   - Fokus pada jumlah operasi yang dilakukan\n\n2. Space Complexity:\n   - Mengukur jumlah memori yang digunakan algoritma\n   - Termasuk memori untuk variabel, struktur data, dan call stack\n   - Juga dinyatakan dalam notasi Big O\n\nContoh Trade-off:\n- Algoritma Fibonacci dengan rekursi memiliki time complexity O(2^n) dan space complexity O(n) karena call stack\n- Fibonacci dengan dynamic programming (memoization) memiliki time complexity O(n) tetapi space complexity O(n) karena array penyimpanan\n- Fibonacci dengan pendekatan iterative memiliki time complexity O(n) dan space complexity O(1)\n\nKesimpulan: Sering kali kita harus memilih antara waktu dan ruang. Algoritma yang lebih cepat mungkin memerlukan lebih banyak memori, dan sebaliknya.",
+    "tags": ["Algoritma", "Kompleksitas", "Big O", "Analisis"]
+  },
+  {
+    "type": "essay",
+    "title": "Essay Jaringan Komputer - OSI Model",
+    "subject": "Jaringan Komputer",
+    "category": "UTS",
+    "difficulty": "medium",
+    "essayQuestion": "Jelaskan 7 layer pada OSI Model dan fungsi masing-masing layer!",
+    "essayAnswer": "OSI (Open Systems Interconnection) Model memiliki 7 layer:\n\n1. Physical Layer:\n   - Layer paling bawah\n   - Menangani transmisi bit mentah melalui media fisik\n   - Contoh: kabel, wireless, hub\n\n2. Data Link Layer:\n   - Menangani transfer data antar node yang berdekatan\n   - Error detection dan correction\n   - Contoh: Ethernet, Wi-Fi, Switch\n\n3. Network Layer:\n   - Routing dan forwarding paket data\n   - Logical addressing (IP address)\n   - Contoh: IP, Router\n\n4. Transport Layer:\n   - Pengiriman data end-to-end\n   - Flow control dan error recovery\n   - Contoh: TCP, UDP\n\n5. Session Layer:\n   - Mengelola session/koneksi antar aplikasi\n   - Sinkronisasi dan dialog control\n\n6. Presentation Layer:\n   - Format data dan enkripsi\n   - Kompresi dan translasi data\n   - Contoh: SSL/TLS, JPEG, MPEG\n\n7. Application Layer:\n   - Layer teratas yang berinteraksi dengan user\n   - Protokol aplikasi\n   - Contoh: HTTP, FTP, SMTP, DNS",
+    "tags": ["Jaringan", "OSI Model", "Protokol"]
+  },
+  {
+    "type": "document",
+    "title": "Makalah Sistem Operasi - Process Scheduling",
+    "subject": "Sistem Operasi",
+    "category": "Tugas",
+    "difficulty": "medium",
+    "documentTitle": "Analisis Algoritma Process Scheduling",
+    "documentType": "makalah",
+    "documentContent": "BAB I - PENDAHULUAN\n\n1.1 Latar Belakang\nProcess scheduling adalah salah satu fungsi penting dalam sistem operasi yang menentukan proses mana yang akan dieksekusi oleh CPU. Algoritma scheduling yang efisien dapat meningkatkan performa sistem secara keseluruhan.\n\n1.2 Rumusan Masalah\n- Apa saja jenis-jenis algoritma process scheduling?\n- Bagaimana cara kerja masing-masing algoritma?\n- Apa kelebihan dan kekurangan setiap algoritma?\n\n1.3 Tujuan\n- Memahami konsep process scheduling\n- Menganalisis berbagai algoritma scheduling\n- Membandingkan performa algoritma\n\nBAB II - PEMBAHASAN\n\n2.1 First Come First Served (FCFS)\n- Proses yang datang pertama akan dieksekusi pertama\n- Sederhana dan mudah diimplementasi\n- Kekurangan: Convoy effect, waiting time tinggi\n\n2.2 Shortest Job First (SJF)\n- Proses dengan burst time terpendek dieksekusi pertama\n- Optimal untuk average waiting time\n- Kekurangan: Sulit memprediksi burst time, starvation\n\n2.3 Round Robin (RR)\n- Setiap proses mendapat time quantum yang sama\n- Fair untuk semua proses\n- Kekurangan: Context switching overhead\n\n2.4 Priority Scheduling\n- Proses dengan prioritas tertinggi dieksekusi pertama\n- Fleksibel dan dapat dikustomisasi\n- Kekurangan: Starvation untuk low priority process\n\n2.5 Multilevel Queue\n- Proses dikelompokkan dalam beberapa queue\n- Setiap queue memiliki algoritma scheduling sendiri\n- Cocok untuk sistem dengan berbagai tipe proses\n\nBAB III - KESIMPULAN\n\nPemilihan algoritma scheduling bergantung pada:\n- Jenis sistem (batch, interactive, real-time)\n- Kriteria performa (throughput, response time, waiting time)\n- Kebutuhan fairness\n\nTidak ada algoritma yang sempurna untuk semua skenario. Sistem operasi modern sering menggunakan kombinasi beberapa algoritma untuk mengoptimalkan performa.\n\nDAFTAR PUSTAKA\n- Silberschatz, A., Galvin, P. B., & Gagne, G. (2018). Operating System Concepts.\n- Tanenbaum, A. S., & Bos, H. (2014). Modern Operating Systems.",
+    "tags": ["Sistem Operasi", "Scheduling", "CPU", "Makalah"]
+  },
+  {
+    "type": "document",
+    "title": "Laporan Praktikum Basis Data - ERD",
+    "subject": "Basis Data",
+    "category": "Praktikum",
+    "difficulty": "easy",
+    "documentTitle": "Perancangan ERD Sistem Perpustakaan",
+    "documentType": "laporan",
+    "documentContent": "LAPORAN PRAKTIKUM\nMata Kuliah: Basis Data\nTopik: Entity Relationship Diagram (ERD)\n\nI. TUJUAN\n- Memahami konsep ERD\n- Merancang database menggunakan ERD\n- Mengimplementasikan ERD ke dalam schema database\n\nII. DASAR TEORI\nEntity Relationship Diagram (ERD) adalah diagram yang menunjukkan relasi antar entitas dalam sebuah database. Komponen ERD:\n\n1. Entity: Objek yang akan disimpan datanya\n2. Attribute: Karakteristik dari entity\n3. Relationship: Hubungan antar entity\n4. Cardinality: Jumlah kemunculan entity (1:1, 1:N, M:N)\n\nIII. LANGKAH KERJA\n\n1. Identifikasi Kebutuhan Sistem\nSistem Perpustakaan memerlukan:\n- Data buku\n- Data anggota\n- Data peminjaman\n- Data pengembalian\n\n2. Identifikasi Entity\n- Buku (id_buku, judul, pengarang, penerbit, tahun)\n- Anggota (id_anggota, nama, alamat, telepon)\n- Peminjaman (id_pinjam, id_buku, id_anggota, tgl_pinjam, tgl_kembali)\n\n3. Tentukan Relationship\n- Anggota meminjam Buku (M:N)\n- Dipecah menjadi: \n  * Anggota - Peminjaman (1:N)\n  * Buku - Peminjaman (1:N)\n\n4. Gambar ERD\n[Diagram ERD akan digambar di sini]\n\nIV. IMPLEMENTASI SQL\n\nCREATE TABLE buku (\n    id_buku INT PRIMARY KEY,\n    judul VARCHAR(200),\n    pengarang VARCHAR(100),\n    penerbit VARCHAR(100),\n    tahun INT\n);\n\nCREATE TABLE anggota (\n    id_anggota INT PRIMARY KEY,\n    nama VARCHAR(100),\n    alamat TEXT,\n    telepon VARCHAR(15)\n);\n\nCREATE TABLE peminjaman (\n    id_pinjam INT PRIMARY KEY,\n    id_buku INT,\n    id_anggota INT,\n    tgl_pinjam DATE,\n    tgl_kembali DATE,\n    FOREIGN KEY (id_buku) REFERENCES buku(id_buku),\n    FOREIGN KEY (id_anggota) REFERENCES anggota(id_anggota)\n);\n\nV. KESIMPULAN\n- ERD membantu visualisasi struktur database\n- Relasi M:N perlu dipecah menjadi tabel junction\n- ERD yang baik memudahkan implementasi ke SQL\n\nVI. REFERENSI\n- Modul Praktikum Basis Data\n- Connolly, T., & Begg, C. (2015). Database Systems.",
+    "tags": ["Database", "ERD", "SQL", "Laporan", "Praktikum"]
+  }
+]
